@@ -1,5 +1,6 @@
 import numpy as np
 import nnfs 
+import matplotlib.pyplot as plt
 from nnfs.datasets import spiral_data
 
 nnfs.init()
@@ -20,6 +21,16 @@ dense1 = Layer_Dense(2,3) # 2 inputs and three neurones (outputs)
 
 dense1.forward(X)
 
-print(np.array(dense1.output))
 
-print((dense1.output).shape)
+dense2 = Layer_Dense(3,2)
+dense2.forward(dense1.output)
+
+
+
+
+
+# print(dense1.output)
+# print(np.shape(dense1.output))
+
+print(dense2.output)
+print(X)
