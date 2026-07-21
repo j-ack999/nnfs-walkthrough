@@ -8,3 +8,5 @@
 
 # ReLU is considered to be more powerful than the Sigmoid function which is interesting. The bend property is 'very effective' which is something to look into, since I struggle to see how 
 # this could be more efficient than the sigmoid function! Also, surely we wont have information about the input for values less than or equal to zero if the output is zero. 
+
+# next is the softmax function 
